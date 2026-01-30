@@ -1,0 +1,42 @@
+
+{
+"name": "CORREDOR DEL LABERINTO",
+"image": "https://i.postimg.cc/vBBCNWHH/El-Corredor-del-Laberinto-I-2014-Pelicula.jpg",
+"url": "https://af1cionados.vercel.app/saga%20CORREDOR%20DEL%20LABERINTO.w3u",
+"info": "bY Virgin Mary",
+"author": "🅰️🅵1🅲🅸🅾️🅽🅰️🅳🅾️🆂",
+"telegram": "@YIsus_mEx",
+"stations":
+[
+
+    {
+      "name": "CORREDOR DEL LABERINTO, EL",
+      "image": "https://i.postimg.cc/vBBCNWHH/El-Corredor-del-Laberinto-I-2014-Pelicula.jpg",
+      "url": "https://byseraguci.com/d/gj3ywcofe6hv/el-corredor-del-laberinto",
+      "info": "[Español 2014]",
+        "userAgent":"PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
+      "isHost": "true",
+      "online": "true"
+    },
+    {
+      "name": "CORREDOR DEL LABERINTO 2, EL",
+      "image": "https://i.postimg.cc/qBcZxbGX/El-Corredor-del-laberinto-2-2015-Pelicula.jpg",
+      "url": "https://byseraguci.com/d/sy0w0cjr3gx7/el-corredor-del-laberinto-scorch-trials",
+        "userAgent":"PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
+      "info": "[Español 2015]",
+      "isHost": "true",
+      "online": "true"
+    },
+    {
+      "name": "CORREDOR DEL LABERINTO 3, EL",
+      "image": "https://i.postimg.cc/5y9533xn/El-Corredor-del-Laberinto-3-2018-Pelicula.jpg",
+      "url": "https://byseraguci.com/d/gcxprpqn4dt3/el-corredor-del-laberinto-la-cura-mortal",
+        "userAgent":"PlusMediaPlayer/0.0.9 Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
+      "info": "[Español 2018]",
+      "isHost": "true",
+      "online": "true"
+    }
+
+]
+}
+
